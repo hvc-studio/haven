@@ -113,7 +113,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 
 /* work */
 .workhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:var(--s4)}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s4);margin-top:var(--s6)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4);margin-top:var(--s6)}
 .card .frame{aspect-ratio:9/19.5;border:8px solid var(--ink);border-radius:34px;overflow:hidden;background:var(--ink)}
 .card .frame video{width:100%;height:100%;object-fit:cover}
 .card h3{margin-top:var(--s3);font-size:18px}
@@ -123,7 +123,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .wide .frame{aspect-ratio:16/9;border:8px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--ink)}
 .wide .frame video{width:100%;height:100%;object-fit:cover}
 .wide a.more{display:inline-block;margin-top:var(--s3);font:600 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase}
-@media (max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){.wide{grid-template-columns:1fr}}
 @media (max-width:420px){.grid{gap:var(--s3)}.card .frame{border-width:6px;border-radius:26px}}
 
@@ -280,12 +280,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(-
       <div class="card reveal">
         <div class="frame"><video src="media/game.mp4" poster="media/game.jpg" autoplay muted loop playsinline preload="none"></video></div>
         <h3>Original mobile game</h3><p>Art, animation, story and code</p><span class="tag">In development</span>
-      </div>
-      <div class="card reveal">
-        <a href="https://hvc-studio.github.io/imogenengo/" target="_blank" rel="noopener" style="text-decoration:none">
-          <div class="frame" style="display:grid;place-items:center;background:var(--soft);border-color:var(--ink)"><span style="font:700 26px/1.1 var(--display);text-transform:uppercase;text-align:center;padding:var(--s3)">Open the live site&nbsp;→</span></div>
-        </a>
-        <h3>Imogene Ngo</h3><p>Personal site with a cinematic 3D hero</p><span class="tag">Live website</span>
       </div>
     </div>
     <div class="wide reveal">
