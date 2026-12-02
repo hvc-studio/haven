@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haven Content Studios | Reels, Websites and AI Search for Arizona Businesses</title>
+<meta name="description" content="Big-brand marketing for local businesses in Maricopa, Chandler and Casa Grande. Reels, websites and AI search from a studio that has created for P&G, Samsung and Apple through agency partners.">
+<link rel="canonical" href="https://hvc-studio.github.io/haven/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Haven Content Studios">
+<meta property="og:title" content="Haven Content Studios">
+<meta property="og:description" content="Big-brand marketing for the business down the street. Reels, websites and AI search in Maricopa, Chandler and Casa Grande.">
+<meta property="og:url" content="https://hvc-studio.github.io/haven/">
+<meta property="og:image" content="https://hvc-studio.github.io/haven/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"ProfessionalService","@id":"https://hvc-studio.github.io/haven/#studio","name":"Haven Content Studios","url":"https://hvc-studio.github.io/haven/","description":"Social content and reels, websites, and AI search optimization for local businesses.","areaServed":[{"@type":"City","name":"Maricopa, AZ"},{"@type":"City","name":"Chandler, AZ"},{"@type":"City","name":"Casa Grande, AZ"},{"@type":"AdministrativeArea","name":"Pinal County, AZ"},{"@type":"AdministrativeArea","name":"East Valley, AZ"}],"address":{"@type":"PostalAddress","addressRegion":"AZ","addressCountry":"US"},"priceRange":"$$$","knowsAbout":["Instagram reels","Short-form video","Motion carousels","Website design","Local SEO","AI search optimization","Generative engine optimization"],"makesOffer":[{"@type":"Offer","name":"Free visibility audit","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Monthly partnership","priceSpecification":{"@type":"PriceSpecification","minPrice":"2000","priceCurrency":"USD","unitText":"MONTH"}}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Do I have to be on camera?","acceptedAnswer":{"@type":"Answer","text":"No. We can film you, your team and your space, or build motion content that never needs a face. Most clients do a mix."}},
+{"@type":"Question","name":"What is AI search?","acceptedAnswer":{"@type":"Answer","text":"More people now ask ChatGPT, Gemini or Google's AI answer who to hire. We set up your website and listings so those tools can read who you are, where you are and why people pick you, so you're the business they name."}},
+{"@type":"Question","name":"Do I own my website?","acceptedAnswer":{"@type":"Answer","text":"Yes. The site, the domain and the content are yours."}},
+{"@type":"Question","name":"What does it cost?","acceptedAnswer":{"@type":"Answer","text":"The visibility audit is free. Monthly partnerships start at $2,000."}},
+{"@type":"Question","name":"Where do you work?","acceptedAnswer":{"@type":"Answer","text":"Maricopa, Chandler, Casa Grande and the rest of the East Valley and Pinal County, in person. We also work with businesses anywhere remotely."}}]}
+]}
+</script>
+<style>
+/* Spacing runs on the golden ratio: 16 x phi^n -> 6, 10, 16, 26, 42, 68, 110, 178 */
+:root{
+  --ink:#0a0a0a; --paper:#ffffff; --mute:#6b6b6b; --line:#e6e6e6; --soft:#f5f5f3;
+  --s1:6px; --s2:10px; --s3:16px; --s4:26px; --s5:42px; --s6:68px; --s7:110px; --s8:178px;
+  --wrap:1180px;
+  --display:"Inter Tight","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --body:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.618 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--s4)}
+.eyebrow{font:600 12px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.02em;line-height:1.02}
+h1{font-size:clamp(40px,6vw,84px);text-transform:uppercase;letter-spacing:-.035em}
+h2{font-size:clamp(34px,4.6vw,64px);text-transform:uppercase;letter-spacing:-.03em}
+h3{font-size:22px;letter-spacing:-.01em;line-height:1.2}
+.lede{font-size:clamp(18px,1.6vw,21px);max-width:38ch;color:#222}
+.btn{display:inline-flex;align-items:center;gap:var(--s2);height:56px;padding:0 var(--s5);background:var(--ink);color:var(--paper);text-decoration:none;font:600 14px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--ink);transition:background .25s,color .25s}
+.btn:hover{background:var(--paper);color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+section{padding:var(--s7) 0}
+.rule{border-top:1px solid var(--ink)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.mark{font:700 15px/1 var(--display);letter-spacing:.28em;text-transform:uppercase;text-decoration:none}
+.navlinks{display:flex;gap:var(--s5);align-items:center}
+.navlinks a{text-decoration:none;font:500 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase}
+.navlinks .btn{height:42px;padding:0 var(--s4);font-size:12px}
+@media (max-width:760px){.navlinks a:not(.btn){display:none}}
+
+/* hero: text column : phone column = 1.618 : 1 */
+.hero{padding:var(--s6) 0 var(--s7)}
+.hero .wrap{display:grid;grid-template-columns:1.618fr 1fr;gap:var(--s6);align-items:center}
+.hero h1{margin:var(--s4) 0}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:var(--s3);margin-top:var(--s5)}
+.hero .fine{margin-top:var(--s4);font-size:13px;color:var(--mute)}
+.phone{position:relative;width:100%;max-width:300px;margin:0 auto;aspect-ratio:9/19.5;border:10px solid var(--ink);border-radius:42px;overflow:hidden;background:var(--ink);box-shadow:0 42px 68px -26px rgba(0,0,0,.35)}
+.phone video{width:100%;height:100%;object-fit:cover}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero .phone{max-width:240px}}
+
+/* brands */
+.brands{padding:var(--s5) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.brands .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s5)}
+.brands .eyebrow{flex-basis:100%}
+.brands ul{list-style:none;display:flex;flex-wrap:wrap;gap:var(--s3) var(--s5)}
+.brands li{font:600 clamp(17px,1.9vw,24px)/1.2 var(--display);letter-spacing:-.01em}
+.brands .note{flex-basis:100%;font-size:12px;color:var(--mute)}
+
+/* problem */
+.split{display:grid;grid-template-columns:1fr 1.618fr;gap:var(--s6)}
+.places{display:grid;gap:0;counter-reset:p}
+.place{display:grid;grid-template-columns:68px 1fr;gap:var(--s4);padding:var(--s4) 0;border-top:1px solid var(--line)}
+.place:last-child{border-bottom:1px solid var(--line)}
+.place .n{font:700 42px/1 var(--display);letter-spacing:-.03em}
+.place p{color:#333;margin-top:var(--s1)}
+.punch{margin-top:var(--s5);font:600 22px/1.4 var(--display);max-width:30ch}
+@media (max-width:860px){.split{grid-template-columns:1fr;gap:var(--s5)}}
+
+/* services */
+.dark{background:var(--ink);color:var(--paper)}
+.dark .eyebrow{color:#9a9a9a}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#2a2a2a;margin-top:var(--s6);border:1px solid #2a2a2a}
+.svc article{background:var(--ink);padding:var(--s5) var(--s4) var(--s6)}
+.svc .k{font:600 12px/1 var(--body);letter-spacing:.22em;color:#9a9a9a}
+.svc h3{margin:var(--s4) 0 var(--s3);font-size:26px}
+.svc p{color:#cfcfcf}
+.bundle{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--s4);margin-top:var(--s5);padding:var(--s5) var(--s4);border:1px solid var(--paper)}
+.bundle h3{font-size:clamp(24px,2.6vw,34px);text-transform:uppercase;letter-spacing:-.02em}
+.bundle p{color:#cfcfcf;max-width:46ch;margin-top:var(--s2)}
+.dark .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.dark .btn:hover{background:transparent;color:var(--paper)}
+@media (max-width:860px){.svc{grid-template-columns:1fr}}
+
+/* work */
+.workhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:var(--s4)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s4);margin-top:var(--s6)}
+.card .frame{aspect-ratio:9/19.5;border:8px solid var(--ink);border-radius:34px;overflow:hidden;background:var(--ink)}
+.card .frame video{width:100%;height:100%;object-fit:cover}
+.card h3{margin-top:var(--s3);font-size:18px}
+.card p{font-size:14px;color:var(--mute);margin-top:var(--s1)}
+.tag{display:inline-block;margin-top:var(--s2);font:600 11px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--ink);padding:5px 8px}
+.wide{display:grid;grid-template-columns:1.618fr 1fr;gap:var(--s5);align-items:center;margin-top:var(--s6);padding-top:var(--s6);border-top:1px solid var(--line)}
+.wide .frame{aspect-ratio:16/9;border:8px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--ink)}
+.wide .frame video{width:100%;height:100%;object-fit:cover}
+.wide a.more{display:inline-block;margin-top:var(--s3);font:600 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase}
+@media (max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){.wide{grid-template-columns:1fr}}
+@media (max-width:420px){.grid{gap:var(--s3)}.card .frame{border-width:6px;border-radius:26px}}
+
+/* story */
+.story .split{align-items:start}
+.portrait{aspect-ratio:4/5;background:var(--soft);border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.portrait .ph{font:700 110px/1 var(--display);color:#d8d8d4;letter-spacing:-.04em}
+.story .body p{margin-top:var(--s4);max-width:58ch;font-size:18px}
+.story .body p:first-of-type{margin-top:var(--s5)}
+.sig{margin-top:var(--s5);font:600 14px/1 var(--body);letter-spacing:.18em;text-transform:uppercase}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s5);margin-top:var(--s6)}
+.steps .n{font:700 68px/1 var(--display);letter-spacing:-.04em}
+.steps h3{margin:var(--s3) 0 var(--s2)}
+.steps p{color:#333}
+@media (max-width:860px){.steps{grid-template-columns:1fr}}
+
+/* faq */
+details{border-top:1px solid var(--line);padding:var(--s4) 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:var(--s3);font:600 20px/1.3 var(--display)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:500}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:var(--s3);max-width:62ch;color:#333}
+
+/* audit */
+.audit .split{align-items:start}
+.audit ul{list-style:none;margin-top:var(--s5)}
+.audit li{padding:var(--s2) 0;border-top:1px solid var(--line)}
+.audit li:last-child{border-bottom:1px solid var(--line)}
+.formbox{border:1px solid var(--ink);padding:var(--s4)}
+.formbox iframe{width:100%;border:0;min-height:760px}
+
+footer{padding:var(--s6) 0;border-top:1px solid var(--ink);font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s3)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:760px){section{padding:var(--s6) 0}.wrap{padding:0 var(--s3)}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="mark" href="#top">Haven</a>
+    <div class="navlinks">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#story">Story</a>
+      <a class="btn" href="#audit">Free audit</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Maricopa · Chandler · Casa Grande</p>
+      <h1>Big-brand marketing for the business down the street.</h1>
+      <p class="lede">I've created for P&amp;G, Samsung and Apple through agency partners. Now I build the same thing for local businesses: reels people stop on, a website that books the call, and the name ChatGPT gives when someone asks who to hire.</p>
+      <div class="ctas">
+        <a class="btn" href="#audit">Get my free audit</a>
+        <a class="btn ghost" href="#work">See the work</a>
+      </div>
+      <p class="fine">Free. You get a short video of what's costing you calls, within two business days.</p>
+    </div>
+    <div class="phone" aria-label="Website we built, shown on a phone">
+      <video src="media/demaris.mp4" poster="media/demaris.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    </div>
+  </div>
+</header>
+
+<div class="brands">
+  <div class="wrap">
+    <p class="eyebrow">Brands I've created for</p>
+    <ul>
+      <li>P&amp;G</li><li>Samsung</li><li>Apple</li><li>High Performance Nutrition</li><li>Tru Supplements</li><li>Ambrosia Collective</li>
+    </ul>
+    <p class="note">P&amp;G, Samsung and Apple work was done through agency partners. Names belong to their owners and don't imply endorsement.</p>
+  </div>
+</div>
+
+<section id="problem">
+  <div class="wrap split">
+    <div class="reveal">
+      <p class="eyebrow">The problem</p>
+      <h2 style="margin-top:var(--s4)">Your customers decide before they call.</h2>
+    </div>
+    <div class="reveal">
+      <div class="places">
+        <div class="place"><span class="n">01</span><div><h3>Instagram</h3><p>They check if you look open, busy and worth it. A page that hasn't posted in months reads like a business that closed.</p></div></div>
+        <div class="place"><span class="n">02</span><div><h3>Google and ChatGPT</h3><p>They ask who's best near them. If those tools can't read your website, they name your competitor instead.</p></div></div>
+        <div class="place"><span class="n">03</span><div><h3>Your website</h3><p>They decide in seconds if you're the real deal. A slow or dated site sends them back to the search results.</p></div></div>
+      </div>
+      <p class="punch">Lose any one of the three and the call goes to someone else. We fix all three.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="services">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h2 style="margin-top:var(--s4);max-width:16ch">Three things that bring in the calls.</h2>
+    <div class="svc">
+      <article class="reveal">
+        <p class="k">01</p>
+        <h3>Content and reels</h3>
+        <p>Short videos and motion carousels made for your business every week. Planned, filmed or built, edited, posted and reported on. You approve everything before it goes out.</p>
+      </article>
+      <article class="reveal">
+        <p class="k">02</p>
+        <h3>Websites</h3>
+        <p>Fast, phone-first sites built to turn a visit into a booked call. Clear offer, real proof, one obvious next step. You own the site and the domain.</p>
+      </article>
+      <article class="reveal">
+        <p class="k">03</p>
+        <h3>AI search</h3>
+        <p>We set up your website and listings so Google, ChatGPT and Gemini can read who you are, where you are and why people pick you. Then we track whether they name you.</p>
+      </article>
+    </div>
+    <div class="bundle reveal">
+      <div>
+        <h3>The Haven System</h3>
+        <p>All three, one team, one monthly plan. Partnerships start at $2,000 a month.</p>
+      </div>
+      <a class="btn" href="#audit">Start with a free audit</a>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="workhead">
+      <div>
+        <p class="eyebrow">Work</p>
+        <h2 style="margin-top:var(--s4)">Built in-house.</h2>
+      </div>
+      <p class="lede" style="max-width:34ch">Every site, frame and line of code here was made by the studio. Each one is shown on a phone, because that's where your customers will see yours.</p>
+    </div>
+    <div class="grid">
+      <div class="card reveal">
+        <div class="frame"><video src="media/demaris.mp4" poster="media/demaris.jpg" autoplay muted loop playsinline preload="none"></video></div>
+        <h3>Demaris Parker</h3><p>Bodywork studio, Phoenix</p><span class="tag">Website</span>
+      </div>
+      <div class="card reveal">
+        <div class="frame"><video src="media/peach.mp4" poster="media/peach.jpg" autoplay muted loop playsinline preload="none"></video></div>
+        <h3>Peach Fitness</h3><p>Women-only gym, Maricopa</p><span class="tag">Website concept</span>
+      </div>
+      <div class="card reveal">
+        <div class="frame"><video src="media/game.mp4" poster="media/game.jpg" autoplay muted loop playsinline preload="none"></video></div>
+        <h3>Original mobile game</h3><p>Art, animation, story and code</p><span class="tag">In development</span>
+      </div>
+      <div class="card reveal">
+        <a href="https://hvc-studio.github.io/imogenengo/" target="_blank" rel="noopener" style="text-decoration:none">
+          <div class="frame" style="display:grid;place-items:center;background:var(--soft);border-color:var(--ink)"><span style="font:700 26px/1.1 var(--display);text-transform:uppercase;text-align:center;padding:var(--s3)">Open the live site&nbsp;→</span></div>
+        </a>
+        <h3>Imogene Ngo</h3><p>Personal site with a cinematic 3D hero</p><span class="tag">Live website</span>
+      </div>
+    </div>
+    <div class="wide reveal">
+      <div class="frame"><video src="media/bidslabs.mp4" poster="media/bidslabs.jpg" autoplay muted loop playsinline preload="none"></video></div>
+      <div>
+        <p class="eyebrow">Brand and website concept</p>
+        <h3 style="font-size:30px;margin-top:var(--s3)">BidSlabs</h3>
+        <p style="margin-top:var(--s3);color:#333">A premium look and site for a trading-card marketplace, built from the brand up: identity, pages and the signature inspection experience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story rule" id="story">
+  <div class="wrap split">
+    <div class="portrait reveal">
+      <!-- Replace with A's photo: <img src="media/a.jpg" alt="Founder of Haven Content Studios"> -->
+      <span class="ph">H</span>
+    </div>
+    <div class="body reveal">
+      <p class="eyebrow">The story</p>
+      <h2 style="margin-top:var(--s4)">From the big brands to Main Street.</h2>
+      <p>I've created for brands like P&amp;G, Samsung and Apple through agency partners, and for High Performance Nutrition, Tru Supplements and Ambrosia Collective. I learned what those brands pay for: work that stops the scroll and makes people buy.</p>
+      <p>I also design and build games. Games teach you fast that people decide in the first few seconds whether to stay. I bring that to every reel and every homepage.</p>
+      <p>Local businesses usually get the leftovers of marketing. Templates, stock photos, an agency that stops answering after the contract is signed. I started Haven Content Studios to give the business down the street the standard the big brands get, from someone who picks up the phone.</p>
+      <p class="sig">Haven Content Studios · Arizona</p>
+    </div>
+  </div>
+</section>
+
+<section class="rule">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2 style="margin-top:var(--s4)">Three steps.</h2>
+    <div class="steps">
+      <div class="reveal"><span class="n">1</span><h3>Free audit</h3><p>I check your website, Google, ChatGPT and Instagram, then send you a short video showing exactly what's costing you calls.</p></div>
+      <div class="reveal"><span class="n">2</span><h3>The plan</h3><p>If it's a fit, you get a 30-day plan: what we'll make, where it goes and what it should bring in.</p></div>
+      <div class="reveal"><span class="n">3</span><h3>We run it</h3><p>We build, post and report every month. You see the numbers and approve the work. You run your business.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="rule" id="faq">
+  <div class="wrap split">
+    <div><p class="eyebrow">Questions</p><h2 style="margin-top:var(--s4)">Before you ask.</h2></div>
+    <div>
+      <details><summary>Do I have to be on camera?</summary><p>No. We can film you, your team and your space, or build motion content that never needs a face. Most clients do a mix.</p></details>
+      <details><summary>What is AI search?</summary><p>More people now ask ChatGPT, Gemini or Google's AI answer who to hire. We set up your website and listings so those tools can read who you are, where you are and why people pick you, so you're the business they name.</p></details>
+      <details><summary>Do I own my website?</summary><p>Yes. The site, the domain and the content are yours.</p></details>
+      <details><summary>What does it cost?</summary><p>The visibility audit is free. Monthly partnerships start at $2,000.</p></details>
+      <details><summary>Where do you work?</summary><p>Maricopa, Chandler, Casa Grande and the rest of the East Valley and Pinal County, in person. We also work with businesses anywhere remotely.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="audit rule" id="audit">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Free visibility audit</p>
+      <h2 style="margin-top:var(--s4)">See what's costing you calls.</h2>
+      <p class="lede" style="margin-top:var(--s4)">Tell me about your business. I'll send you a short video walking through what I find.</p>
+      <ul>
+        <li>How you show up when someone asks ChatGPT who to hire</li>
+        <li>What Google sees on your website</li>
+        <li>How your Instagram reads to a new customer</li>
+        <li>The first three fixes, in order</li>
+      </ul>
+    </div>
+    <div class="formbox">
+      <iframe data-tally-src="https://tally.so/embed/8NQPDz?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1&source=website" loading="lazy" title="Free visibility audit"></iframe>
+      <noscript><a href="https://tally.so/r/8NQPDz">Open the audit form</a></noscript>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Haven Content Studios · Arizona</span>
+    <span>Serving Maricopa, Chandler, Casa Grande and the East Valley</span>
+  </div>
+</footer>
+
+<script src="https://tally.so/widgets/embed.js" async onload="Tally.loadEmbeds()"></script>
+<script>
+  // reveal on scroll
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  // only play videos while on screen (saves data on phones)
+  const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.2});
+  document.querySelectorAll('video').forEach(v=>vo.observe(v));
+  // fallback if the Tally script loads before the iframe is ready
+  window.addEventListener('load',()=>{if(window.Tally)Tally.loadEmbeds();else document.querySelectorAll('iframe[data-tally-src]').forEach(f=>f.src=f.dataset.tallySrc)});
+</script>
+</body>
+</html>
