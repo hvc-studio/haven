@@ -22,12 +22,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"ProfessionalService","@id":"https://www.havencontentstudios.com/#studio","name":"Haven Content Studios","url":"https://www.havencontentstudios.com/","email":"info@havencontentstudios.com","description":"Social content and reels, websites, and AI search optimization for local businesses.","areaServed":[{"@type":"City","name":"Maricopa, AZ"},{"@type":"City","name":"Chandler, AZ"},{"@type":"City","name":"Casa Grande, AZ"},{"@type":"AdministrativeArea","name":"Pinal County, AZ"},{"@type":"AdministrativeArea","name":"East Valley, AZ"}],"address":{"@type":"PostalAddress","addressRegion":"AZ","addressCountry":"US"},"priceRange":"$$$","knowsAbout":["Instagram reels","Short-form video","Motion carousels","Website design","Local SEO","AI search optimization","Generative engine optimization"],"makesOffer":[{"@type":"Offer","name":"Free visibility audit","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Monthly partnership","priceSpecification":{"@type":"PriceSpecification","minPrice":"2000","priceCurrency":"USD","unitText":"MONTH"}}]},
+{"@type":"ProfessionalService","@id":"https://www.havencontentstudios.com/#studio","name":"Haven Content Studios","url":"https://www.havencontentstudios.com/","email":"info@havencontentstudios.com","description":"Social content and reels, websites, and AI search optimization for local businesses.","areaServed":[{"@type":"City","name":"Maricopa, AZ"},{"@type":"City","name":"Chandler, AZ"},{"@type":"City","name":"Casa Grande, AZ"},{"@type":"AdministrativeArea","name":"Pinal County, AZ"},{"@type":"AdministrativeArea","name":"East Valley, AZ"}],"address":{"@type":"PostalAddress","addressRegion":"AZ","addressCountry":"US"},"priceRange":"$500-$2,000/mo","knowsAbout":["Instagram reels","Short-form video","Motion carousels","Website design","Local SEO","AI search optimization","Generative engine optimization"],"makesOffer":[{"@type":"Offer","name":"Free visibility audit","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Visibility plan","price":"500","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"500","priceCurrency":"USD","unitText":"MONTH"}},{"@type":"Offer","name":"Growth plan","price":"1500","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"1500","priceCurrency":"USD","unitText":"MONTH"}},{"@type":"Offer","name":"The Haven System","price":"2000","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"2000","priceCurrency":"USD","unitText":"MONTH"}}]},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Do I have to be on camera?","acceptedAnswer":{"@type":"Answer","text":"No. We can film you, your team and your space, or build motion content that never needs a face. Most clients do a mix."}},
 {"@type":"Question","name":"What is AI search?","acceptedAnswer":{"@type":"Answer","text":"More people now ask ChatGPT, Gemini or Google's AI answer who to hire. We set up your website and listings so those tools can read who you are, where you are and why people pick you, so you're the business they name."}},
 {"@type":"Question","name":"Do I own my website?","acceptedAnswer":{"@type":"Answer","text":"Yes. The site, the domain and the content are yours."}},
-{"@type":"Question","name":"What does it cost?","acceptedAnswer":{"@type":"Answer","text":"The visibility audit is free. Monthly partnerships start at $2,000."}},
+{"@type":"Question","name":"What does it cost?","acceptedAnswer":{"@type":"Answer","text":"The visibility audit is free. Plans are $500, $1,500 or $2,000 a month, with a three-month minimum."}},
 {"@type":"Question","name":"Where do you work?","acceptedAnswer":{"@type":"Answer","text":"Maricopa, Chandler, Casa Grande and the rest of the East Valley and Pinal County, in person. We also work with businesses anywhere remotely."}}]}
 ]}
 </script>
@@ -110,6 +110,22 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .dark .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
 .dark .btn:hover{background:transparent;color:var(--paper)}
 @media (max-width:860px){.svc{grid-template-columns:1fr}}
+
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4);margin-top:var(--s6)}
+.tier{border:1px solid #3a3a3a;padding:var(--s5) var(--s4);display:flex;flex-direction:column}
+.tier.best{border-color:var(--paper);background:#151515}
+.tier .k{font:600 12px/1.4 var(--body);letter-spacing:.22em;text-transform:uppercase;color:#9a9a9a}
+.tier .k em{font-style:normal;color:var(--ink);background:var(--paper);padding:3px 6px;margin-left:var(--s2);letter-spacing:.14em}
+.tier .price{font:700 clamp(42px,4.4vw,60px)/1 var(--display);letter-spacing:-.03em;margin-top:var(--s4)}
+.tier .price span{font-size:16px;font-weight:500;color:#9a9a9a;letter-spacing:0;margin-left:4px}
+.tier .for{margin-top:var(--s3);color:#cfcfcf}
+.tier ul{list-style:none;margin:var(--s4) 0 var(--s5);flex:1}
+.tier li{padding:var(--s2) 0;border-top:1px solid #2a2a2a;color:#e6e6e6;font-size:15px}
+.tier .btn{justify-content:center;padding:0 var(--s3)}
+.dark .btn.ghost{background:transparent;color:var(--paper);border-color:#6b6b6b}
+.dark .btn.ghost:hover{background:var(--paper);color:var(--ink)}
+.tiernote{margin-top:var(--s4);font-size:13px;color:#9a9a9a}
+@media (max-width:960px){.tiers{grid-template-columns:1fr}}
 
 /* work */
 .workhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:var(--s4)}
@@ -249,47 +265,46 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(-
         <p>We set up your website and listings so Google, ChatGPT and Gemini can read who you are, where you are and why people pick you. Then we track whether they name you.</p>
       </article>
     </div>
-    <div class="bundle reveal">
-      <div>
-        <h3>The Haven System</h3>
-        <p>All three, one team, one monthly plan. Partnerships start at $2,000 a month.</p>
-      </div>
-      <a class="btn" href="#audit">Start with a free audit</a>
+    <div class="tiers">
+      <article class="tier reveal">
+        <p class="k">Visibility</p>
+        <p class="price">$500<span>/mo</span></p>
+        <p class="for">Get found on Google and ChatGPT.</p>
+        <ul>
+          <li>Google and AI search fixes</li>
+          <li>Google Business Profile cleanup</li>
+          <li>AI crawler access and business code</li>
+          <li>Monthly report: where you show up</li>
+        </ul>
+        <a class="btn ghost" href="#audit">Start with a free audit</a>
+      </article>
+      <article class="tier reveal">
+        <p class="k">Growth</p>
+        <p class="price">$1,500<span>/mo</span></p>
+        <p class="for">Get found, then look worth the call.</p>
+        <ul>
+          <li>Everything in Visibility</li>
+          <li>8 reels or motion carousels a month</li>
+          <li>Website updates</li>
+          <li>Review-request system</li>
+          <li>Monthly strategy call</li>
+        </ul>
+        <a class="btn ghost" href="#audit">Start with a free audit</a>
+      </article>
+      <article class="tier best reveal">
+        <p class="k">The Haven System <em>Best value</em></p>
+        <p class="price">$2,000<span>/mo</span></p>
+        <p class="for">All three, run for you.</p>
+        <ul>
+          <li>Everything in Growth</li>
+          <li>16 reels or motion carousels a month</li>
+          <li>Full website rebuild, then ongoing care</li>
+          <li>Strategy call every two weeks</li>
+        </ul>
+        <a class="btn" href="#audit">Start with a free audit</a>
+      </article>
     </div>
-  </div>
-</section>
-
-<section id="work">
-  <div class="wrap">
-    <div class="workhead">
-      <div>
-        <p class="eyebrow">Work</p>
-        <h2 style="margin-top:var(--s4)">Built in-house.</h2>
-      </div>
-      <p class="lede" style="max-width:34ch">Every site, frame and line of code here was made by the studio. Each one is shown on a phone, because that's where your customers will see yours.</p>
-    </div>
-    <div class="grid">
-      <div class="card reveal">
-        <div class="frame"><video src="media/demaris.mp4" poster="media/demaris.jpg" autoplay muted loop playsinline preload="none"></video></div>
-        <h3>Demaris Parker</h3><p>Bodywork studio, Phoenix</p><span class="tag">Website</span>
-      </div>
-      <div class="card reveal">
-        <div class="frame"><video src="media/peach.mp4" poster="media/peach.jpg" autoplay muted loop playsinline preload="none"></video></div>
-        <h3>Peach Fitness</h3><p>Women-only gym, Maricopa</p><span class="tag">Website concept</span>
-      </div>
-      <div class="card reveal">
-        <div class="frame"><video src="media/game.mp4" poster="media/game.jpg" autoplay muted loop playsinline preload="none"></video></div>
-        <h3>Original mobile game</h3><p>Art, animation, story and code</p><span class="tag">In development</span>
-      </div>
-    </div>
-    <div class="wide reveal">
-      <div class="frame"><video src="media/bidslabs.mp4" poster="media/bidslabs.jpg" autoplay muted loop playsinline preload="none"></video></div>
-      <div>
-        <p class="eyebrow">Brand and website concept</p>
-        <h3 style="font-size:30px;margin-top:var(--s3)">BidSlabs</h3>
-        <p style="margin-top:var(--s3);color:#333">A premium look and site for a trading-card marketplace, built from the brand up: identity, pages and the signature inspection experience.</p>
-      </div>
-    </div>
+    <p class="tiernote">Three-month minimum. You own your website, domain and content.</p>
   </div>
 </section>
 
@@ -329,7 +344,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(-
       <details><summary>Do I have to be on camera?</summary><p>No. We can film you, your team and your space, or build motion content that never needs a face. Most clients do a mix.</p></details>
       <details><summary>What is AI search?</summary><p>More people now ask ChatGPT, Gemini or Google's AI answer who to hire. We set up your website and listings so those tools can read who you are, where you are and why people pick you, so you're the business they name.</p></details>
       <details><summary>Do I own my website?</summary><p>Yes. The site, the domain and the content are yours.</p></details>
-      <details><summary>What does it cost?</summary><p>The visibility audit is free. Monthly partnerships start at $2,000.</p></details>
+      <details><summary>What does it cost?</summary><p>The visibility audit is free. Plans are $500, $1,500 or $2,000 a month, with a three-month minimum.</p></details>
       <details><summary>Where do you work?</summary><p>Maricopa, Chandler, Casa Grande and the rest of the East Valley and Pinal County, in person. We also work with businesses anywhere remotely.</p></details>
     </div>
   </div>
