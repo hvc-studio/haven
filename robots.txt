@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hvc-studio.github.io/haven/sitemap.xml
+Sitemap: https://www.havencontentstudios.com/sitemap.xml
