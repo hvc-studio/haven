@@ -244,7 +244,7 @@ export function startStreet(opts) {
     const set = v => {
       winM.emissiveIntensity = v * (big ? .38 : 1.25); winM.color.setHex(v > .02 ? 0x1a1208 : 0x0c0d12);
       doorM.emissiveIntensity = v * .9;
-      signM.emissiveIntensity = v * 1.35;
+      signM.emissiveIntensity = v * .7;
       bulbM.color.setHex(0xffd39a).multiplyScalar(lerp(.12, 3, v));
       pl.material.opacity = v * .5;
       if (tvM) tvM.color.setScalar(v * 1.05);
@@ -294,14 +294,14 @@ export function startStreet(opts) {
     const body = new THREE.Mesh(new THREE.BoxGeometry(14, 7.5, 6), new THREE.MeshStandardMaterial({ color: 0x141414, roughness: .55, metalness: .1 }));
     body.position.set(0, 3.75, -3); body.castShadow = body.receiveShadow = true; g.add(body);
     const word = draw(1024, 220, (c, W, H) => { c.fillStyle = '#000'; c.fillRect(0, 0, W, H); c.fillStyle = '#fff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = '700 150px "Inter Tight"'; c.letterSpacing = '42px'; c.fillText('HAVEN', W / 2 + 20, H / 2 + 6); });
-    const wm = new THREE.Mesh(new THREE.PlaneGeometry(8, 8 * 220 / 1024), new THREE.MeshBasicMaterial({ map: word, toneMapped: false })); wm.material.color.setScalar(1.5); wm.position.set(0, 6.0, .03); g.add(wm);
+    const wm = new THREE.Mesh(new THREE.PlaneGeometry(8, 8 * 220 / 1024), new THREE.MeshBasicMaterial({ map: word, toneMapped: false })); wm.material.color.setScalar(.7); wm.position.set(0, 6.0, .03); g.add(wm);
     const doorT = draw(400, 880, (c, W, H) => {
       const gr = c.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, '#fff3dc'); gr.addColorStop(1, '#ffb867'); c.fillStyle = gr; c.fillRect(0, 0, W, H);
       c.fillStyle = '#0a0a0a'; c.textAlign = 'center'; c.font = '700 64px "Inter Tight"'; c.letterSpacing = '6px'; c.fillText('FREE', W / 2, H * .34); c.fillText('AUDIT', W / 2, H * .34 + 70);
       c.font = '600 24px "Inter"'; c.letterSpacing = '5px'; c.fillText('COME IN', W / 2, H * .34 + 128);
       c.fillRect(W * .82, H * .5, 10, 70);
     });
-    const doorM = new THREE.MeshBasicMaterial({ map: doorT, toneMapped: false }); doorM.color.setScalar(1.2);
+    const doorM = new THREE.MeshBasicMaterial({ map: doorT, toneMapped: false }); doorM.color.setScalar(.9);
     const door = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 3.5), doorM); door.position.set(0, 1.75, .03); g.add(door);
     const winMs = [];
     for (const sx of [-4.2, 4.2]) { const m = darkGlass(); m.emissiveMap = INTERIOR[1]; winMs.push(m); interiorMs.push({ m, tile: 5, a: 4.6 / 3 }); const wn = new THREE.Mesh(new THREE.PlaneGeometry(4.6, 3), m); wn.position.set(sx, 2.0, .03); g.add(wn); }
@@ -479,7 +479,7 @@ export function startStreet(opts) {
   // 04 the door: the rest of the street, then the studio's windows
   [['L0', .80], ['R7', .815], ['L6', .83], ['L7', .845], ['L8', .86], ['R8', .875], ['R9', .89], ['L10', .90], ['R10', .91]]
     .forEach(([id, a], i) => onAt(a, a + .03, v => S[id].set(v), 20 + i));
-  onAt(.92, .96, v => { haven.winMs.forEach(m => { m.emissiveIntensity = v * .9; }); haven.doorM.color.setScalar(lerp(1.15, 1.35, v)); haven.dp.material.opacity = lerp(.35, .7, v); }, 40);
+  onAt(.92, .96, v => { haven.winMs.forEach(m => { m.emissiveIntensity = v * .9; }); haven.doorM.color.setScalar(lerp(.85, .95, v)); haven.dp.material.opacity = lerp(.35, .7, v); }, 40);
 
   // ---------- frame ----------
   let visible = true, stopped = false, lastP = -1, lastSize = '', raf = 0;

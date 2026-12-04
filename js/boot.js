@@ -124,7 +124,7 @@ if (FILM) {
   const go = async () => {
     try {
       await Promise.all(['700 40px "Inter Tight"', '500 20px "Inter"', '400 20px "Inter"', '600 20px "Inter"'].map(f => document.fonts.load(f))).catch(() => {});
-      const { startStreet } = await import('./street.js?v=20261204s');
+      const { startStreet } = await import('./street.js?v=20261204t');
       let first = true;
       film = startStreet({
         canvas: gl, getP: () => p, phone: touch, sites: SITES, reels: REELS, holder: $('.vids'),
