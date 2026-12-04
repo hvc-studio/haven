@@ -152,6 +152,25 @@ html.film.gl-live .poster{opacity:0}
   html.film .stage::after{content:"";position:absolute;z-index:1;left:0;right:0;bottom:0;height:42%;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.88) 30%);opacity:var(--veil,0);pointer-events:none}
 }
 
+/* scroll guide: tells first-time visitors to keep scrolling (every 3D site gets one) */
+.prog,.cue{display:none}
+html.film .prog{display:block;position:absolute;z-index:4;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.12)}
+html.film .prog i{display:block;height:100%;background:var(--paper);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+html.film .cue{display:flex;position:absolute;z-index:5;right:max(var(--s3),calc((100vw - var(--wrap))/2));top:50%;transform:translateY(-50%);width:84px;flex-direction:column;align-items:center;gap:12px;padding:16px 6px;background:rgba(10,10,10,.55);border:1px solid rgba(255,255,255,.16);border-radius:44px;color:var(--paper);font:600 11px/1.3 var(--body);letter-spacing:.14em;text-transform:uppercase;text-align:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .5s}
+html.film .cue.on{opacity:1;pointer-events:auto}
+html.film .cue:hover{background:rgba(40,40,40,.75)}
+.cue-ic{position:relative;width:24px;height:38px;border:2px solid currentColor;border-radius:13px;flex:none}
+.cue-ic i{position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:currentColor;animation:cue-wheel 1.6s ease-in-out infinite}
+@keyframes cue-wheel{0%{transform:translateY(0);opacity:0}20%{opacity:1}75%{transform:translateY(13px);opacity:0}100%{opacity:0}}
+@keyframes cue-swipe{0%{transform:translateY(16px);opacity:0}20%{opacity:1}75%{transform:translateY(0);opacity:0}100%{opacity:0}}
+@media (max-aspect-ratio:4/5){
+  html.film .cue{top:auto;right:auto;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);width:auto;flex-direction:row;gap:10px;padding:9px 18px 9px 12px;background:rgba(18,18,18,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-color:rgba(255,255,255,.22);font-size:12px;letter-spacing:.08em;white-space:nowrap}
+  .cue-ic{width:16px;height:28px;border-radius:9px}
+  .cue-ic i{top:auto;bottom:4px;width:6px;height:6px;margin-left:-3px;border-radius:50%;animation-name:cue-swipe}
+  html.film .beat{bottom:calc(var(--s4) + 56px + env(safe-area-inset-bottom))}
+}
+@media (prefers-reduced-motion:reduce){.cue-ic i{animation:none;opacity:1}}
+
 /* plain mode: the same story as a stacked page */
 html.plain #gl,html.plain .haze{display:none}
 html.plain .hero{display:grid;grid-template-columns:1.618fr 1fr;gap:var(--s6);align-items:center;max-width:var(--wrap);margin:0 auto;padding:calc(68px + var(--s6)) var(--s4) var(--s7)}
@@ -287,6 +306,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(-
 <section id="film" class="on-night" aria-label="One customer's evening">
   <div class="stage">
     <div class="grain" aria-hidden="true"></div>
+    <div class="prog" aria-hidden="true"><i></i></div>
+    <button class="cue" type="button" aria-label="Go to the next part of the story">
+      <span class="cue-ic" aria-hidden="true"><i></i></span>
+      <span class="cue-t">Scroll down</span>
+    </button>
     <header class="hero" id="top" data-in="0" data-out=".055">
       <div>
         <p class="eyebrow">Maricopa · Chandler · Casa Grande</p>

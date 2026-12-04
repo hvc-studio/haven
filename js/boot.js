@@ -102,7 +102,32 @@ function tick(now) {
   const show = ab.bottom > 0;
   gl.style.opacity = gl.classList.contains('live') ? (show ? fade : 0).toFixed(3) : '';
   film && film.setVisible(show && fade > .01);
+  guide(now, show);
 }
+
+// ---------- scroll guide: shows at the start and whenever the visitor stops mid-story ----------
+const cue = $('.cue'), cueT = $('.cue-t'), prog = $('.prog');
+const touch = matchMedia('(pointer:coarse)').matches;
+const STOPS = [0, .09, .24, .38, .54, .75];   // where each part of the story starts
+let lastMove = performance.now();
+addEventListener('scroll', () => { lastMove = performance.now(); }, { passive: true });
+function guide(now, show) {
+  prog.style.setProperty('--p', p.toFixed(4));
+  const start = p < .02;
+  const idle = now - lastMove > (start ? 700 : 2200);
+  const inStory = show && p < .985 && audit.getBoundingClientRect().top > innerHeight * .6;
+  cue.classList.toggle('on', inStory && idle);
+  const label = start ? (touch ? 'Swipe up to start the story' : 'Scroll down')
+    : p > .74 ? (touch ? 'Swipe up for your free audit' : 'Keep scrolling')
+    : (touch ? 'Swipe up to keep watching' : 'Keep scrolling');
+  if (cueT.textContent !== label) cueT.textContent = label;
+}
+cue.addEventListener('click', () => {
+  const next = STOPS.find(s => s > p + .01);
+  const y = next === undefined ? audit.offsetTop : top + (next + .03) * len;
+  scrollTo({ top: y, behavior: 'smooth' });
+  lastMove = performance.now();
+});
 
 if (FILM) {
   measure(); addEventListener('resize', measure);
