@@ -26,7 +26,7 @@ $$('.chip').forEach(b => b.addEventListener('click', () => {
 }));
 
 // ---------- media ----------
-const SRC = { reel: 'media/reel-2.mp4', game: 'media/game-2.mp4', demaris: 'media/demaris-2.mp4', taxmom: 'media/taxmom.mp4', bidslabs: 'media/bidslabs.mp4' };
+const SRC = { reel: 'media/reel-3.mp4', game: 'media/game-2.mp4', demaris: 'media/demaris-2.mp4', taxmom: 'media/taxmom.mp4', bidslabs: 'media/bidslabs.mp4' };
 const holder = $('.vids'), vids = {};
 function video(n, load) {
   let v = vids[n];
@@ -147,7 +147,7 @@ if (FILM) {
   const go = async () => {
     try {
       await document.fonts.ready;
-      const { startFilm } = await import('./film.js?v=20261204d');
+      const { startFilm } = await import('./film.js?v=20261204e');
       let first = true, slow = 0, frames = 0;
       film = startFilm({
         canvas: gl, getP: () => p, getTrade, video, isPhone: matchMedia('(pointer:coarse)').matches,
