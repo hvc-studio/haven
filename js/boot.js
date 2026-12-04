@@ -26,7 +26,7 @@ $$('.chip').forEach(b => b.addEventListener('click', () => {
 }));
 
 // ---------- media ----------
-const SRC = { peach: 'media/peach.mp4', game: 'media/game.mp4', demaris: 'media/demaris.mp4', bidslabs: 'media/bidslabs.mp4' };
+const SRC = { peach: 'media/peach.mp4', game: 'media/game-2.mp4', demaris: 'media/demaris.mp4', bidslabs: 'media/bidslabs.mp4' };
 const holder = $('.vids'), vids = {};
 function video(n, load) {
   let v = vids[n];
