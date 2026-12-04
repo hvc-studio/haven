@@ -26,7 +26,7 @@ $$('.chip').forEach(b => b.addEventListener('click', () => {
 }));
 
 // ---------- media ----------
-const SRC = { peach: 'media/peach.mp4', game: 'media/game-2.mp4', demaris: 'media/demaris.mp4', bidslabs: 'media/bidslabs.mp4' };
+const SRC = { reel: 'media/reel.mp4', game: 'media/game-2.mp4', demaris: 'media/demaris-2.mp4', taxmom: 'media/taxmom.mp4', bidslabs: 'media/bidslabs.mp4' };
 const holder = $('.vids'), vids = {};
 function video(n, load) {
   let v = vids[n];
@@ -56,6 +56,13 @@ if (!FILM) {
   }), { threshold: .25 });
   $$('.shot video').forEach(v => io.observe(v));
 }
+
+// ---------- our work: clips load and play only while on screen ----------
+const showIO = new IntersectionObserver(es => es.forEach(e => {
+  const v = e.target;
+  if (e.isIntersecting) { if (!v.getAttribute('src')) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause();
+}), { threshold: .2 });
+$$('.showcase video').forEach(v => showIO.observe(v));
 
 // ---------- the form loads just before it is reached ----------
 let tallyAsked = false;
@@ -140,7 +147,7 @@ if (FILM) {
   const go = async () => {
     try {
       await document.fonts.ready;
-      const { startFilm } = await import('./film.js');
+      const { startFilm } = await import('./film.js?v=20261204c');
       let first = true, slow = 0, frames = 0;
       film = startFilm({
         canvas: gl, getP: () => p, getTrade, video, isPhone: matchMedia('(pointer:coarse)').matches,

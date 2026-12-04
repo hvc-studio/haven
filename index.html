@@ -171,6 +171,27 @@ html.film .cue:hover{background:rgba(40,40,40,.75)}
 }
 @media (prefers-reduced-motion:reduce){.cue-ic i{animation:none;opacity:1}}
 
+/* our work: IG posts, websites, game */
+.showcase{padding:var(--s7) 0}
+.showcase .sub{margin:var(--s6) 0 var(--s4);font:600 13px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;color:#a8a8a8}
+.showcase figure{margin:0}
+.showcase figcaption{margin-top:var(--s2);font-size:14px;color:#bdbdbd}
+.showcase .ig{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3)}
+.showcase .ig video,.showcase .ig img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#151515;border-radius:6px}
+.showcase .devices{display:grid;grid-template-columns:repeat(3,minmax(0,240px));gap:var(--s5) var(--s4);justify-content:start}
+.showcase .ph{border:6px solid #1c1c1e;border-radius:28px;overflow:hidden;background:#000;aspect-ratio:480/1040;box-shadow:0 0 0 1px #333}
+.showcase .ph video{display:block;width:100%;height:100%;object-fit:cover}
+.showcase .wide{grid-column:1/-1;max-width:760px}
+.showcase .ls{border:6px solid #1c1c1e;border-radius:14px;overflow:hidden;background:#000;aspect-ratio:16/9;box-shadow:0 0 0 1px #333}
+.showcase .ls video{display:block;width:100%;height:100%;object-fit:cover}
+.brands .more{flex-basis:100%;margin-top:var(--s2);font-size:16px}
+@media (max-width:700px){
+  .showcase .ig{grid-template-columns:repeat(2,1fr);gap:var(--s2)}
+  .showcase .devices{grid-template-columns:repeat(2,1fr);gap:var(--s4) var(--s3)}
+  .showcase .ph{border-width:4px;border-radius:20px}
+  .showcase figcaption{font-size:13px}
+}
+
 /* plain mode: the same story as a stacked page */
 html.plain #gl,html.plain .haze{display:none}
 html.plain .hero{display:grid;grid-template-columns:1.618fr 1fr;gap:var(--s6);align-items:center;max-width:var(--wrap);margin:0 auto;padding:calc(68px + var(--s6)) var(--s4) var(--s7)}
@@ -294,7 +315,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(-
   <div class="wrap">
     <a class="mark" href="#top">Haven</a>
     <div class="navlinks">
-      <a href="#work">Work</a>
+      <a href="#showcase">Work</a>
       <a href="#services">Services</a>
       <a href="#story">Story</a>
       <a class="btn" href="#audit">Free audit</a>
@@ -329,7 +350,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(-
         </div>
         <div class="ctas">
           <a class="btn" href="#audit">Get my free audit</a>
-          <a class="btn ghost" href="#work">See the work</a>
+          <a class="btn ghost" href="#showcase">See the work</a>
         </div>
         <p class="fine">Free. You get a short video of what's costing you calls, within two business days.</p>
       </div>
@@ -357,17 +378,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(-
       <h2>They check your Instagram.</h2>
       <p class="say">They're deciding if you look open, busy and worth it. A page that hasn't posted in months reads like a business that closed.</p>
       <p class="fix"><b>What we do here</b>8 to 16 reels or motion carousels a month. Planned, made, posted and reported on.</p>
-      <div class="tags"><span class="tag" data-sub data-in=".38" data-out=".465">Our work · Peach Fitness concept reel</span><span class="tag" data-sub data-in=".47" data-out=".535">Our work · A game we designed and built</span></div>
-      <div class="shot"><div class="frame"><video muted loop playsinline preload="none" poster="media/peach.webp" data-src="media/peach.mp4" aria-label="Peach Fitness concept reel"></video></div><div class="frame"><video muted loop playsinline preload="none" poster="media/game-2.webp" data-src="media/game-2.mp4" aria-label="A game we designed and built"></video></div></div>
+      <div class="tags"><span class="tag" data-sub data-in=".38" data-out=".465">Our work · Reel for a solar consultant</span><span class="tag" data-sub data-in=".47" data-out=".535">Our work · A game we designed and built</span></div>
+      <div class="shot"><div class="frame"><video muted loop playsinline preload="none" poster="media/reel.webp" data-src="media/reel.mp4" aria-label="Reel for a solar consultant"></video></div><div class="frame"><video muted loop playsinline preload="none" poster="media/game-2.webp" data-src="media/game-2.mp4" aria-label="A game we designed and built"></video></div></div>
     </article>
 
     <article class="beat" data-in=".54" data-out=".745">
       <p class="time">8:58 <small>PM</small></p>
       <h2>They open your website.</h2>
-      <p class="say">They decide in seconds if you're the real deal, then looks for the button.</p>
+      <p class="say">They decide in seconds if you're the real deal, then look for the button.</p>
       <p class="fix"><b>What we do here</b>Fast, phone-first sites with a clear offer, real proof and one next step. You own the site and the domain.</p>
-      <div class="tags"><span class="tag" data-sub data-in=".54" data-out=".655">Our work · Demaris Parker website</span><span class="tag" data-sub data-in=".66" data-out=".745">Our work · BidSlabs website concept</span></div>
-      <div class="shot"><div class="frame"><video muted loop playsinline preload="none" poster="media/demaris.webp" data-src="media/demaris.mp4" aria-label="Demaris Parker website"></video></div><div class="frame side"><video muted loop playsinline preload="none" poster="media/bidslabs.webp" data-src="media/bidslabs.mp4" aria-label="BidSlabs website concept"></video></div></div>
+      <div class="tags"><span class="tag" data-sub data-in=".54" data-out=".6">Our work · Demaris Parker website</span><span class="tag" data-sub data-in=".605" data-out=".655">Our work · TaxMom website</span><span class="tag" data-sub data-in=".66" data-out=".745">Our work · BidSlabs website concept</span></div>
+      <div class="shot"><div class="frame"><video muted loop playsinline preload="none" poster="media/demaris-2.webp" data-src="media/demaris-2.mp4" aria-label="Demaris Parker website"></video></div><div class="frame"><video muted loop playsinline preload="none" poster="media/taxmom.webp" data-src="media/taxmom.mp4" aria-label="TaxMom website"></video></div><div class="frame side"><video muted loop playsinline preload="none" poster="media/bidslabs.webp" data-src="media/bidslabs.mp4" aria-label="BidSlabs website concept"></video></div></div>
     </article>
 
     <article class="beat" data-in=".75" data-out="1.01">
@@ -408,9 +429,33 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(-
     <ul>
       <li>P&amp;G, Samsung and Apple <span class="via">through agency partners</span></li><li>High Performance Nutrition</li><li>Tru Supplements</li><li>Ambrosia Collective</li>
     </ul>
+    <p class="more">Plus many more brands across fitness, beauty, supplements, music, and TV and commercial production.</p>
     <p class="note">Names belong to their owners and don't imply endorsement.</p>
   </div>
 </div>
+
+<section class="dark on-night showcase" id="showcase">
+  <div class="wrap">
+    <p class="eyebrow">Our work</p>
+    <h2 style="margin-top:var(--s4);max-width:18ch">Posts, websites and a game. All made here.</h2>
+    <h3 class="sub">Instagram posts</h3>
+    <div class="ig">
+      <figure><video muted loop playsinline preload="none" poster="media/ig/ig1.webp" data-src="media/ig/ig1.mp4" aria-label="Reel for a solar consultant"></video><figcaption>Reel · Solar consultant, Arizona</figcaption></figure>
+      <figure><video muted loop playsinline preload="none" poster="media/ig/ig3.webp" data-src="media/ig/ig3.mp4" aria-label="Unboxing reel for a family creator"></video><figcaption>Reel · Family creator, brand unboxing</figcaption></figure>
+      <figure><video muted loop playsinline preload="none" poster="media/ig/ig4.webp" data-src="media/ig/ig4.mp4" aria-label="Animated quiz carousel"></video><figcaption>Animated carousel · Power-bill quiz</figcaption></figure>
+      <figure><video muted loop playsinline preload="none" poster="media/ig/ig2.webp" data-src="media/ig/ig2.mp4" aria-label="Reel explaining a doubled power bill"></video><figcaption>Reel · Solar consultant, Arizona</figcaption></figure>
+      <figure><img src="media/ig/ig6.webp" loading="lazy" alt="Carousel cover: Got solar but still a big bill?" width="360" height="450"><figcaption>Carousel · Solar explainer</figcaption></figure>
+      <figure><video muted loop playsinline preload="none" poster="media/ig/ig5.webp" data-src="media/ig/ig5.mp4" aria-label="Reel on a utility rate increase"></video><figcaption>Reel · Utility rate news</figcaption></figure>
+    </div>
+    <h3 class="sub">Websites and games</h3>
+    <div class="devices">
+      <figure><div class="ph"><video muted loop playsinline preload="none" poster="media/demaris-2.webp" data-src="media/demaris-2.mp4" aria-label="Demaris Parker website"></video></div><figcaption>Demaris Parker · Bodywork, Phoenix</figcaption></figure>
+      <figure><div class="ph"><video muted loop playsinline preload="none" poster="media/taxmom.webp" data-src="media/taxmom.mp4" aria-label="TaxMom website"></video></div><figcaption>TaxMom · Accounting, West Valley</figcaption></figure>
+      <figure><div class="ph"><video muted loop playsinline preload="none" poster="media/game-2.webp" data-src="media/game-2.mp4" aria-label="Gameplay from an original game"></video></div><figcaption>Original game · Designed and built in-house</figcaption></figure>
+      <figure class="wide"><div class="ls"><video muted loop playsinline preload="none" poster="media/bidslabs.webp" data-src="media/bidslabs.mp4" aria-label="BidSlabs website concept"></video></div><figcaption>BidSlabs · Trading-card marketplace concept</figcaption></figure>
+    </div>
+  </div>
+</section>
 
 <section class="dark on-night" id="services">
   <div class="wrap">
@@ -485,7 +530,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(-
     <div class="body">
       <p class="eyebrow">The story</p>
       <h2 style="margin-top:var(--s4)">The big-brand standard, for Main Street.</h2>
-      <p>I've created for global consumer brands through agency partners, and for High Performance Nutrition, Tru Supplements and Ambrosia Collective. I learned what those brands pay for: work that stops the scroll and makes people buy.</p>
+      <p>I've created for global consumer brands through agency partners, for High Performance Nutrition, Tru Supplements and Ambrosia Collective, and for many more brands across fitness, beauty, supplements, music, and TV and commercial production. I learned what those brands pay for: work that stops the scroll and makes people buy.</p>
       <p>I also design and build games. Games teach you fast that people decide in the first few seconds whether to stay. I bring that to every reel and every homepage.</p>
       <p>Local businesses usually get the leftovers of marketing. Templates, stock photos, an agency that stops answering after the contract is signed. I started Haven Content Studios to give the business down the street the standard the big brands get, from someone who picks up the phone.</p>
       <p class="sig">Haven Content Studios · Arizona</p>
@@ -534,6 +579,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(-
   </div>
 </footer>
 
-<script type="module" src="js/boot.js?v=20261204b"></script>
+<script type="module" src="js/boot.js?v=20261204c"></script>
 </body>
 </html>
